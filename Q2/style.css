@@ -1,0 +1,47 @@
+.main-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-row: 100px;
+    gap: 12px;
+}
+.box{
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(57, 52, 52);
+}
+.box1{
+    grid-column: 1 / 4;
+    background-color: crimson;
+}
+.box2{
+    grid-row: 2/4;
+    background-color: cornflowerblue;
+}
+.box5{
+    grid-column: 2 / 4;
+    grid-row: 3 /  4;
+    background-color: teal;
+}
+.box4{
+    background-color: skyblue;
+}
+.box3{
+    background-color: steelblue;
+}
+.box6{
+    background-color: springgreen;
+}
+.box6{
+    background-color: thistle;
+}
+.box7{
+    background-color: tomato;
+}
+.box8{
+    background-color: yellowgreen;
+}
+.box9{
+    background-color: turquoise;
+}

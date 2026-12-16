@@ -1,0 +1,37 @@
+.main-container{
+    display: grid;
+    grid-template-areas: 
+        "header header header"
+        "sidebar content ads"
+        "footer footer footer";
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: 100px 1fr 100px;
+
+}
+.containers{
+    border: 1px solid;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container1{
+    grid-area: header;
+    background-color: rgb(255, 221, 255);
+}
+.container2{
+    grid-area: sidebar;
+    background-color: rgb(247, 202, 225);
+}
+.container3{
+    grid-area: content;
+    background-color: rgb(251, 185, 202);
+}
+.container4{
+    grid-area: ads;
+    background-color: rgb(255, 196, 255);
+}
+.container5{
+    grid-area: footer;
+    background-color: rgb(255, 221, 255);
+}
